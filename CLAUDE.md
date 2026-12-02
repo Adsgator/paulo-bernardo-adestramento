@@ -216,8 +216,10 @@ alinhar a `#FFFF00`/`#000000` se for mexer ali.
 
 ### Páginas legais e 404
 - `politica-de-privacidade.astro` e `termos-de-uso.astro`: dados do cliente
-  preenchidos (CNPJ 37.040.687/0001-07, e-mail ph_bernardo@yahoo.com.br,
-  hospedagem Vercel, formulário FormSubmit). Sem `TODO` pendente.
+  preenchidos (nome e e-mail ph_bernardo@yahoo.com.br, hospedagem Vercel,
+  formulário FormSubmit). Sem `TODO` pendente. O Paulo é pessoa física, sem
+  CNPJ: não pôr CNPJ nem CPF (o 37.040.687/0001-07 que estava aqui era o da
+  Adsgator, tirado em 2026-12-02).
 - `404.astro` é standalone (sem BaseLayout), com header/footer próprios.
 - O `<header>` fixo dessas três páginas (política, termos, 404) tem
   `transform: translateZ(0)` na `<Image>`/`<img>` da logo. **Não remova**:
